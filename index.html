@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى عمري 2026 ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        
+        body {
+            margin: 0; padding: 0; background: #000; color: white;
+            font-family: 'Cairo', sans-serif; overflow-x: hidden;
+            display: flex; align-items: center; justify-content: center; min-height: 100vh;
+        }
+
+        /* واجهة الدخول */
+        #login-screen {
+            text-align: center; background: rgba(20, 20, 20, 0.95);
+            padding: 40px; border-radius: 30px; border: 2px solid #ff4d6d;
+            width: 85%; max-width: 400px; z-index: 1000;
+        }
+
+        .input-box {
+            width: 100%; padding: 15px; margin: 25px 0; border-radius: 15px;
+            border: 2px solid #ff4d6d; background: #fff; color: #000;
+            font-size: 1.4rem; text-align: center; box-sizing: border-box;
+        }
+
+        .btn-enter {
+            background: #ff4d6d; color: white; border: none; padding: 15px 50px;
+            border-radius: 50px; font-size: 1.3rem; cursor: pointer; width: 100%;
+            font-weight: bold;
+        }
+
+        /* الستايلات الـ 6 */
+        .section {
+            display: none; min-height: 100vh; width: 100%; padding: 40px 20px;
+            flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; box-sizing: border-box;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+        }
+
+        .active { display: flex; }
+
+        .romance-card {
+            background: rgba(255, 255, 255, 0.05); padding: 30px; border-radius: 25px;
+            border-right: 6px solid #ff4d6d; max-width: 500px; line-height: 2.1;
+            font-size: 1.2rem; text-align: justify;
+        }
+
+        .profile-img {
+            width: 280px; height: 380px; border-radius: 25px;
+            border: 4px solid #ff4d6d; margin-bottom: 25px;
+            object-fit: cover; box-shadow: 0 0 25px rgba(255, 77, 109, 0.5);
+        }
+
+        .next-arrow {
+            margin-top: 40px; font-size: 1.2rem; color: #ff4d6d;
+            cursor: pointer; animation: bounce 2s infinite;
+            background: rgba(255, 77, 109, 0.1); padding: 10px 25px; border-radius: 50px;
+        }
+
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 40% {transform: translateY(-10px);} }
+        .heart { position: fixed; top: -10%; color: #ff4d6d; animation: fall linear forwards; z-index: 100; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <div id="login-screen">
+        <h1 style="color: #ff4d6d;">أدخل تاريخنا ❤️</h1>
+        <p style="color: #ccc;">عشان نبدأ سنة 2026 سوا..</p>
+        <input type="text" id="pass" class="input-box" placeholder="22/11">
+        <button class="btn-enter" onclick="check()">دخول يا عمري</button>
+        <p id="err" style="color: #ff4d6d; display: none; margin-top: 15px;">التاريخ غلط يا قلبي 🧐</p>
+    </div>
+
+    <div id="s1" class="section">
+        <div class="romance-card">
+            <h2 style="color: #ff4d6d; text-align: center;">بداية سنة جديدة معاك ❤️</h2>
+            يا عمري، مكنتش أتخيل إن الأيام هتعدي بالسرعة دي وإحنا مع بعض. التاريخ اللي دخلت بيه ده هو أغلى أرقام في حياتي، لأنه اليوم اللي ربنا بعتلي فيه هدية من السما وهي "أنت". كل سنة وأنت السند اللي بتسند عليه.
+        </div>
+        <div class="next-arrow" onclick="go(2)">اضغط هنا عشان تكمل 👇</div>
+    </div>
+
+    <div id="s2" class="section">
+        <img src="https://i.ibb.co/Vp08mYm/1000322394.jpg" class="profile-img">
+        <div class="romance-card">
+            بص للصورة دي كويس.. ده الشخص اللي مالي عليا دنيتي، ده الراجل اللي بفتخر بيه قدام الكل. أنت "عمري" اللي بجد، والحضن اللي برتاح فيه من كل تعب العالم. مفيش كلام يوصف ربع حبي ليك.
+        </div>
+        <div class="next-arrow" onclick="go(3)">لسه فيه كلام تاني 👇</div>
+    </div>
+
+    <div id="s3" class="section">
+        <div class="romance-card">
+            <h2 style="color: #ff4d6d; text-align: center;">شكراً لقلبك 💍</h2>
+            شكراً لأنك بتستحمل جناني، شكراً لأنك كنت واقف جنبي في كل لحظة صعبة عدت عليا. أنت مش بس حبيبي، أنت صاحبي وأخويا وأهلي كلهم. وجودك هو الأمان اللي مخليني قادرة أكمل ومطمنة.
+        </div>
+        <div class="next-arrow" onclick="go(4)">كمل يا حبيبي 👇</div>
+    </div>
+
+    <div id="s4" class="section">
+        <div class="romance-card">
+            <h2 style="color: #ff4d6d; text-align: center;">أمنيتي في 2026 ✨</h2>
+            أمنيتي الوحيدة في السنة دي وكل سنة، إننا نفضل مع بعض، وإيدنا في إيد بعض دايماً. مش عايزة من الدنيا غير إن ضحكتك متفارقش وشك، وإننا نحقق كل اللي حلمنا بيه سوا. أنت مستقبلي كله يا "عمري".
+        </div>
+        <div class="next-arrow" onclick="go(5)">قربنا نخلص 👇</div>
+    </div>
+
+    <div id="s5" class="section">
+        <div class="romance-card">
+            عارف؟ أنا كل يوم بشكر ربنا إنك في حياتي.. أنت الشخص اللي بيخليني أحب الحياة وأحب نفسي. حبك ليا هو اللي مخليني شايفة الدنيا وردي. وعد مني إني هفضل جنبك لآخر يوم في عمري.
+        </div>
+        <div class="next-arrow" onclick="go(6)">آخر حاجة يا قلبي 👇</div>
+    </div>
+
+    <div id="s6" class="section">
+        <h1 style="color: #ff4d6d; font-size: 3.5rem;">بحبك للأبد ❤️</h1>
+        <div class="romance-card" style="text-align: center; border-right: none; border: 1px solid #ff4d6d;">
+            كل ثانية وأنت "عمري".. كل سنة وأنت حبيبي الأول والأخير.. <br>
+            <b>2026 هتكون أحلى سنة عشان إحنا سوا.</b>
+        </div>
+        <p style="margin-top: 30px;">بكل حب، من حبيبتك ❤️💍</p>
+    </div>
+
+    <script>
+        function check() {
+            const p = document.getElementById('pass').value.trim();
+            if(p === '22/11') {
+                document.getElementById('login-screen').style.display = 'none';
+                document.getElementById('s1').classList.add('active');
+                hearts();
+            } else { document.getElementById('err').style.display = 'block'; }
+        }
+        function go(n) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById('s' + n).classList.add('active');
+            window.scrollTo(0,0);
+        }
+        function hearts() {
+            setInterval(() => {
+                const h = document.createElement('div');
+                h.innerHTML = '❤️'; h.classList.add('heart');
+                h.style.left = Math.random() * 100 + 'vw';
+                h.style.animationDuration = (Math.random()*3+2)+'s';
+                document.body.appendChild(h);
+                setTimeout(() => h.remove(), 4000);
+            }, 300);
+        }
+    </script>
+</body>
+</html>
